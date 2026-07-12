@@ -1,0 +1,1 @@
+This program uses a while loop to print numbers from 1 to the given positive integer. The user enters a positive number as input. If the input is less than or equal to 0, the program displays "Please enter a positive number". Otherwise, the while loop starts from 1 and prints each number until it reaches the entered number.
